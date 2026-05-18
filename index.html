@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dnbk3 | Game Developer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    header {
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #38bdf8;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #94a3b8;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text {
+      max-width: 700px;
+      margin: auto;
+      color: #cbd5e1;
+    }
+
+    section {
+      padding: 60px 0;
+      border-top: 1px solid #1e293b;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+      font-size: 28px;
+      color: #38bdf8;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: #1e293b;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 16px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      margin-bottom: 15px;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-right: 20px;
+      margin-top: 10px;
+    }
+
+    footer {
+      padding: 30px 0;
+      text-align: center;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 32px;
+      }
+
+      .subtitle {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+<img
+  class="avatar"
+  src="IMG_5114.JPG"
+  alt="avatar"
+/>
+
+      <h1>Đào Trọng Phúc</h1>
+
+      <div class="subtitle">
+        Game Developer
+      </div>
+
+      <p class="hero-text">
+Game Developer with hands-on experience in gameplay programming,
+ mobile game optimization, and playable ads development using Cocos Creator and Unity.
+ Strong understanding of game systems, performance optimization, and player experience,
+  with a passion for building high-quality games
+      </p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>Skills</h2>
+
+      <div class="skills">
+        <div class="skill">C#</div>
+        <div class="skill">Unity</div>
+        <div class="skill">TypeScript</div>
+        <div class="skill">Cocos Creator</div>
+        <div class="skill">OOP</div>
+        <div class="skill">Git</div>
+        <div class="skill">Design Patterns</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Projects</h2>
+
+      <div class="projects">
+
+        <div class="card">
+          <h3>Epic Banana Run</h3>
+
+          <p>
+           This is a fast-paced 3D endless runner and merge game where players collect,
+            upgrade, and battle enemies through dynamic obstacle-based gameplay.
+          </p>
+
+          <a href="https://www.youtube.com/shorts/zPOV-BJsGL4">View Demo</a>
+        </div>
+
+        <div class="card">
+          <h3>Foodie Sizzle</h3>
+
+          <p>
+            Foodie Sizzle is a casual puzzle game where players sort and 
+            organize colorful skewers by matching ingredients
+             and clearing levels through strategic moves.
+          </p>
+
+          <a href="https://firebasestorage.googleapis.com/v0/b/ply-demo.appspot.com/o/Foodie%2FFoodie_v1.html?alt=media&token=8f435799-aaae-4e4d-9b7e-9fe4cae419e5">View Demo 1</a>
+          
+          <a href="https://firebasestorage.googleapis.com/v0/b/ply-demo.appspot.com/o/Foodie%2FFoodie_ver14_09042026_Google.html?alt=media&token=8ed0f300-08fe-4e28-bea3-ee593e4a7c50">View Demo 2</a>
+        </div>
+
+        <div class="card">
+          <h3>Powder Factory</h3>
+
+          <p>
+            This is a casual color-sorting puzzle game where players organize and collect colored powder through satisfying factory-themed gameplay mechanics.
+          </p>
+
+          <a href="https://firebasestorage.googleapis.com/v0/b/ply-demo.appspot.com/o/PixelSort%2FPowderFactory_v4_lastClick_06052026.html?alt=media&token=02520594-1a90-4f4a-be54-8b91a0127902">View Demo</a>
+        </div>
+
+                <div class="card">
+          <h3>Dreamy Room</h3>
+
+          <p>
+            A cozy organizing puzzle game where players unpack, arrange, and decorate rooms while uncovering emotional stories through relaxing gameplay.
+          </p>
+
+          <a href="https://playground.lunalabs.io/preview/419506/569423/ffe0f0e0f3f5e3b4dcbecc3f16b709e44128fc3617c166045e754ef09cfe9785">View Demo</a>
+        </div>
+
+                <div class="card">
+          <h3>Cookingdom</h3>
+
+          <p>
+            Cookingdom is a cozy ASMR cooking game where players prepare and decorate dishes through relaxing step-by-step mini-games.
+          </p>
+
+          <a href="https://playground.lunalabs.io/preview/409281/554072/ffe0f0e0f3f5e3b4dcbecc3f16b709e44128fc3617c166045e754ef09cfe9785">View Demo</a>
+        </div>
+        
+                <div class="card">
+          <h3>Cosplaydom</h3>
+
+          <p>
+            Cosplaydom is a cozy makeover and dress-up simulation game where players transform clients into iconic cosplay characters through makeup, styling, and ASMR-inspired gameplay.
+          </p>
+
+          <a href="https://firebasestorage.googleapis.com/v0/b/ply-demo.appspot.com/o/Cosplay%2FV1.html?alt=media&token=b99597a8-c230-41a8-a2e5-3b60a71bcaaa">View Demo</a>
+        </div>
+
+               <div class="card">
+          <h3>Bus Jam</h3>
+
+          <p>
+           Bus Jam is a casual sorting puzzle game where players organize passengers into matching buses through colorful and satisfying traffic-based gameplay.
+          </p>
+
+          <a href="https://play.google.com/store/apps/details?id=com.abi.busjam.sortpuzzle">View Demo</a>
+        </div>
+
+               <div class="card">
+          <h3>Yarn Color Sort</h3>
+
+          <p>
+            Yarn Color Sort is a relaxing color-sorting puzzle game where players organize tangled yarn balls into matching containers through satisfying and strategic gameplay.
+          </p>
+
+          <a href="https://playground.lunalabs.io/preview/288975/388073/ffe0f0e0f3f5e3b4dcbecc3f16b709e44128fc3617c166045e754ef09cfe9785">View Demo</a>
+        </div>
+
+               <div class="card">
+          <h3>Fruitagon: Stack Sort</h3>
+
+          <p>
+           Fruit Hexa Sort is a relaxing hexagon sorting puzzle game where players match and merge colorful fruit tiles through satisfying strategic gameplay.
+          </p>
+
+          <a href="https://playground.lunalabs.io/preview/202097/282669/ffe0f0e0f3f5e3b4dcbecc3f16b709e44128fc3617c166045e754ef09cfe9785">View Demo</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Contact</h2>
+
+      <div class="contact">
+         <a href="https://www.facebook.com/dp261/" target="_blank">
+          Facebook
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=phucdt504@gmail.com" target="_blank" >
+          Email
+        </a>
+
+        <a href="https://github.com/dnbk3" target="_blank">
+          GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/daotrongphuc0/" target="_blank">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © 2026 Dnbk3 
+    </div>
+  </footer>
+
+</body>
+</html>
